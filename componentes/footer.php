@@ -1,3 +1,4 @@
+
  <!-- INÍCIO DO RODAPÉ GAMER -->
   <footer class="gamer-footer">
 
