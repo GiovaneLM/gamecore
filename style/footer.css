@@ -1,20 +1,18 @@
 .gamer-footer{
+background-color: #13101f;
+justify-content: center;
+padding: 0px;
+margin-left: auto;
+display: flex;
+gap: 24px;
+list-style: none;
 
-background-color: #3083ff;
-
-font-size: 15px;
-font-style: normal;
-text-align: center;
-padding: 24px 16px;
-margin-top: 40px;
-border-top: 2px solid;
 }
 .footer-container {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   text-align: center; 
   padding: 24px 16px;
   margin-top: 40px; 
-  border-top: 2px solid;
   font-size: 14px;
   line-height: 1.8;
 }
@@ -23,15 +21,16 @@ ul{
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
 }
-
+.footer-bottom{
+  color: #ffeded;
+}
 .footer-col {
-  color: #2b1055;
-  text-decoration: none;
+  color: #ffeded;
+  text-decoration-color: #ffeded;
   font-weight: bold;
   margin: 0 8px;
-}
-
-.footer-col2 {
-  text-decoration: underline;
 }
