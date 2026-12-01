@@ -14,8 +14,7 @@
     </ul>
     <!-- Barra Inferior -->
     <div class="footer-bottom">
-      <p>Feito por mestre joao ;] com muito XP • © 2026 Todos os direitos reservados</p>
-      <p class="press-start">INSERT COIN TO CONTINUE</p>
+      <p> • © 2026 Todos os direitos reservados.</p>
     </div>
   </footer>
   <!-- FIM DO RODAPÉ GAMER -->

@@ -9,10 +9,8 @@ list-style: none;
 
 }
 .footer-container {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   text-align: center; 
-  padding: 24px 16px;
-  margin-top: 40px; 
+  padding: 24px 16px; 
   font-size: 14px;
   line-height: 1.8;
 }
@@ -29,7 +27,7 @@ ul{
   color: #ffeded;
 }
 .footer-col {
-  color: #ffeded;
+  color: #9b82db;
   text-decoration-color: #ffeded;
   font-weight: bold;
   margin: 0 8px;
