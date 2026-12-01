@@ -23,7 +23,7 @@
 
 <body>
     
-<?php include_once "componentes/footer.php"?>
+<?php include_once "componentes/header.php"?>
 
 
 
@@ -31,7 +31,7 @@
 
 
 
-    <main class="container py-4">
+    <main class="container py-4 dark">
         <!-- Destaques -->
         <h5 class="border-start border-primary border-3 ps-2 mb-3">Destaques</h5>
         <div class="row g-3 mb-5">
