@@ -1,3 +1,15 @@
+* {
+  font-family: Orbitron, arial, sans-serif;
+  color: #9b82db;
+}
+body {
+    background: rgb(19 16 31);
+}
+
+.cardinho :is(span, h5, h6, small){
+    color: white;
+}
+
 .navbar,
 .navbar .navbar-brand,
 .navbar .nav-link,
@@ -98,7 +110,6 @@
     background-color: #8050e9;
     border: 1px solid #9568f5;
     border-radius: 8px;
-    font-family: 'Orbitron', sans-serif;
     font-size: 0.8rem;
     font-weight: 600;
     box-shadow: 0 0 12px #8050e980;
