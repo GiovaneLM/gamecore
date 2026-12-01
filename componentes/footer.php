@@ -1,17 +1,4 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <title>Rodapé Gamer</title>
-  <!-- Importando fontes divertidas do Google Fonts -->
-  <link href="https://googleapis.com" rel="stylesheet">
-  <link rel="stylesheet" href="footer.css">
-</head>
-<body>
-
-  <!-- O conteúdo do seu site fica aqui em cima -->
-
-  <!-- INÍCIO DO RODAPÉ GAMER -->
+ <!-- INÍCIO DO RODAPÉ GAMER -->
   <footer class="gamer-footer">
 
     <div class="footer-container">
@@ -26,15 +13,14 @@
 
       <!-- Coluna 2: Navegação -->
       <div class="footer-col">
+        <ul>
         <h4> Menu Rápido</h4>
-        <ul class="footer-links">
           <li><a href="#">Início</a></li>
           <li><a href="#">Inventário</a></li>
           <li><a href="#">Missões</a></li>
           <li><a href="#">Conquistas</a></li>
-        </ul>
       </div>
-
+    </ul>
     <!-- Barra Inferior -->
     <div class="footer-bottom">
       <p>Feito por mestre joao ;] com muito XP • © 2026 Todos os direitos reservados</p>
@@ -42,6 +28,3 @@
     </div>
   </footer>
   <!-- FIM DO RODAPÉ GAMER -->
-
-</body>
-</html>
