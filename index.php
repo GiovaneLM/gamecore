@@ -45,7 +45,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-danger align-self-start">Artigos</span>
                         <h5 class="card-title mt-2">A Arte Conceitual dos Jogos</h5>
                         <small>Anita Gonçalves</small>
@@ -57,7 +57,7 @@
                 <div class="card text-bg-dark flex-fill">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-primary align-self-start">Críticas</span>
                         <h6 class="card-title mt-2">Um RPG de Mundo Aberto para Chamar de Seu</h6>
                     </div>
@@ -65,7 +65,7 @@
                 <div class="card text-bg-dark flex-fill">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-info align-self-start">Notícias</span>
                         <h6 class="card-title mt-2">Aventura Medieval Expandida</h6>
                     </div>
@@ -76,7 +76,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-secondary align-self-start">Guias</span>
                         <h5 class="card-title mt-2">Truques Avançados: Leve Seu Jogo para o Próximo Nível</h5>
                         <small>Anita Gonçalves</small>
@@ -92,7 +92,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-secondary align-self-start">Guias</span>
                         <h5 class="card-title mt-2">Construindo um Império em Elysian Rift</h5>
                         <small>Alves Jacob</small>
@@ -127,7 +127,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-primary align-self-start">Críticas</span>
                         <h6 class="card-title mt-2">Black Ops 2: Um show Visual e Sonoro</h6>
                     </div>
@@ -137,7 +137,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-primary align-self-start">Críticas</span>
                         <h6 class="card-title mt-2">Sunken: Uma Expedição Perigosa pelo Gelado</h6>
                     </div>
@@ -147,7 +147,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-primary align-self-start">Críticas</span>
                         <h6 class="card-title mt-2">Ghost Recon: Missões Secretas num Mundo em Guerra</h6>
                     </div>
@@ -157,7 +157,7 @@
                 <div class="card text-bg-dark h-100">
                     <img src="img/cadeira-gamer-com-luzes-neon-multicoloridas_52683-99749.avif"
                         class="card-img h-100 object-fit-cover" alt="">
-                    <div class="card-img-overlay d-flex flex-column justify-content-end">
+                    <div class="card-img-overlay d-flex flex-column justify-content-end cardinho">
                         <span class="badge text-bg-primary align-self-start">Críticas</span>
                         <h6 class="card-title mt-2">The Eldoria Grimoire: Domine os Terrenos Mais Desafiadores</h6>
                     </div>
