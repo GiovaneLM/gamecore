@@ -16,7 +16,7 @@
             <div class="collapse navbar-collapse" id="navbarGameCore">
                 <ul class="navbar-nav mx-auto">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">
+                        <a class="nav-link active" aria-current="page" href="index.php">
                             Home
                         </a>
                     </li>
@@ -24,7 +24,7 @@
                         <a class="nav-link" href="#">Featured</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#">News</a>
+                        <a class="nav-link" href="noticia.php">News</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">Top Rated</a>

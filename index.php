@@ -1,7 +1,6 @@
 
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,7 +17,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
-
     <style>
         .card {
             min-height: 220px;
@@ -26,17 +24,8 @@
     </style>
     <title>Inicio</title>
 </head>
-
 <body>
-    
 <?php include_once "componentes/header.php"?>
-
-
-
-
-
-
-
     <main class="container py-4 dark">
         <!-- Destaques -->
         <h5 class="border-start border-primary border-3 ps-2 mb-3">Destaques</h5>
@@ -164,18 +153,9 @@
                 </div>
             </div>
         </div>
-
     </main>
 
-
-
-
-
-
 <?php include_once "componentes/footer.php"?>
-
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
